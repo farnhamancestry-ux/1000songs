@@ -1,5 +1,11 @@
 [
-  
+  {
+    "type": "news",
+    "date": "19th December 2026",
+    "title": "Sonic Journal Update",
+    "author": "Josh",
+    "content": "Sonic Journal updates featuring: The Joy Formidable, Pensive Rights, The Sonics and Joshua Marc Séguin. <a href=\"https://1000songs.co.uk/blog.html\">See here.</a>"
+  },
   {
     "type": "news",
     "date": "1st December 2026",
