@@ -1,6 +1,13 @@
 [
   {
     "type": "news",
+    "date": "23rd December 2026",
+    "title": "The Cuts - Dressed to the Nines",
+    "author": "Josh",
+    "content": "1000 Songs favourites The Cuts have released Dressed to the Nines <a href=\"https://open.spotify.com/album/0FyIebXHcuCKaJs10vBBbj?si=AYz7rJAeT96b9N0EJf7Apg&nd=1&dlsi=c56ba8e3fe5c4c31\">Listen here.</a>"
+  },
+  {
+    "type": "news",
     "date": "19th December 2026",
     "title": "Sonic Journal Update",
     "author": "Josh",
