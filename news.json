@@ -2,6 +2,13 @@
 
   {
     "type": "news",
+    "date": "1st January 2027",
+    "title": "Happy News Year",
+    "author": "Josh",
+    "content": "New updates from HRMC, Geeshie Willey and Interlaken<a href=\"https://1000songs.co.uk/blog.html/\"> Read here.</a>"
+  },
+  {
+    "type": "news",
     "date": "25th December 2026",
     "title": "Merry Christmas",
     "author": "Josh",
